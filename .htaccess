@@ -1,0 +1,5 @@
+# Chặn truy cập trực tiếp qua web vào file cấu hình, mã nguồn Python, SQL, tài liệu, nhật ký, bản sao lưu, tập lệnh.
+<FilesMatch "(^\.env|\.(py|sql|md|txt|log|ini|gz|zip|bak|bat|vbs|cnf|lock)$)">
+    Require all denied
+</FilesMatch>
+Options -Indexes

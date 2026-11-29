@@ -1,0 +1,355 @@
+{
+ "Công cha như núi Thái Sơn\nNghĩa mẹ như nước trong nguồn chảy ra": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem uses the majesty of a mountain and the endless flow of a spring to represent the immense, eternal gratitude owed to parents",
+  "genre": "ca_dao",
+  "setting": "A majestic landscape featuring a towering mountain peak and a clear, flowing mountain spring",
+  "subjects": [
+   "a towering mountain peak",
+   "a clear flowing mountain spring"
+  ],
+  "characters": [],
+  "time_and_weather": "Daytime, bright sunlight, clear sky",
+  "mood_colors": "Majestic, golden, deep blue, fresh green",
+  "avoid": [
+   "people",
+   "parents",
+   "father",
+   "mother",
+   "mandarin"
+  ]
+ },
+ "Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem celebrates the beauty of the lotus flower, using its natural colors and structure as the ultimate standard of elegance in a pond",
+  "genre": "ca_dao",
+  "setting": "A serene, calm pond filled with lush aquatic vegetation under soft natural light",
+  "subjects": [
+   "a cluster of pink and white lotus flowers",
+   "large round green lotus leaves",
+   "bright yellow lotus stamens"
+  ],
+  "characters": [],
+  "time_and_weather": "Bright morning, gentle sunlight, clear sky",
+  "mood_colors": "Vibrant green, pure white, soft pink, golden yellow",
+  "avoid": [
+   "people",
+   "buildings",
+   "boats",
+   "animals",
+   "weapons"
+  ]
+ },
+ "Con cò mà đi ăn đêm\nĐậu phải cành mềm lộn cổ xuống ao": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "A folk verse depicting the precarious life of a white egret searching for food at night, symbolizing the hardships of the poor",
+  "genre": "ca_dao",
+  "setting": "A dark, quiet pond at night with a slender bamboo branch hanging over the water surface",
+  "subjects": [
+   "a single white egret",
+   "a slender bamboo branch",
+   "a dark pond"
+  ],
+  "characters": [],
+  "time_and_weather": "Midnight, dark, misty, moonlight reflecting on water",
+  "mood_colors": "Deep indigo, silver, charcoal grey, muted white",
+  "avoid": [
+   "human",
+   "farmer",
+   "fishing net",
+   "house",
+   "village"
+  ]
+ },
+ "Đường vô xứ Huế quanh quanh\nNon xanh nước biếc như tranh họa đồ": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem describes the scenic beauty of the road leading to Hue, comparing the lush green mountains and clear blue water to a traditional landscape painting",
+  "genre": "thien_nhien",
+  "setting": "A winding road leading through a valley with towering green mountains and a clear, reflective river",
+  "subjects": [
+   "towering green mountains",
+   "a clear blue river",
+   "a winding dirt path"
+  ],
+  "characters": [],
+  "time_and_weather": "Bright daylight, clear sky, peaceful atmosphere",
+  "mood_colors": "Vibrant emerald green, deep azure blue, soft sunlight",
+  "avoid": [
+   "people",
+   "buildings",
+   "modern vehicles",
+   "city",
+   "crowds"
+  ]
+ },
+ "Ai ơi bưng bát cơm đầy\nDẻo thơm một hạt đắng cay muôn phần": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem reflects on the immense labor and hardship behind a simple meal, using the rice grain as a symbol of the farmer's toil",
+  "genre": "ca_dao",
+  "setting": "A vast, golden rice paddy field under a bright, expansive sky during harvest season",
+  "subjects": [
+   "a single wooden bowl filled with white rice",
+   "a wide expanse of golden rice stalks"
+  ],
+  "characters": [
+   {
+    "gender": "female",
+    "age": "adult",
+    "description": "a Vietnamese farmer wearing a brown ao ba ba and a conical leaf hat,"
+   }
+  ],
+  "time_and_weather": "Midday, bright sunlight, clear sky",
+  "mood_colors": "Golden yellow, earthy brown, warm sunlight, vibrant green",
+  "avoid": [
+   "mandarin",
+   "palace",
+   "city",
+   "weapon",
+   "luxury"
+  ]
+ },
+ "Gió đưa cành trúc la đà\nTiếng chuông Thiên Mụ canh gà Thọ Xương": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem captures a serene, nostalgic atmosphere of a Vietnamese landscape at dawn, using the sound of temple bells and roosters to evoke a sense of place and time",
+  "genre": "ca_dao",
+  "setting": "A quiet riverbank near an ancient temple at the edge of a village at dawn",
+  "subjects": [
+   "slender bamboo branches swaying over water",
+   "a distant ancient pagoda roof",
+   "a rooster perched on a wooden fence"
+  ],
+  "characters": [],
+  "time_and_weather": "Early morning, misty, soft golden light",
+  "mood_colors": "Muted greens, soft greys, pale gold, hazy blue",
+  "avoid": [
+   "modern buildings",
+   "crowds",
+   "bright neon lights",
+   "war",
+   "soldiers"
+  ]
+ },
+ "Bước tới đèo Ngang bóng xế tà\nCỏ cây chen đá, lá chen hoa": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem captures the melancholic beauty of the Ngang Pass at sunset, where nature grows in wild, dense layers among the rocks",
+  "genre": "co_dien",
+  "setting": "A rugged mountain pass at dusk with steep rocky cliffs and dense wild vegetation",
+  "subjects": [
+   "wild grass growing between jagged rocks",
+   "vibrant flowers intertwined with green leaves"
+  ],
+  "characters": [],
+  "time_and_weather": "Late afternoon, sunset, fading golden light",
+  "mood_colors": "Deep shadows, amber, moss green, twilight purple",
+  "avoid": [
+   "people",
+   "houses",
+   "roads",
+   "animals",
+   "modern structures"
+  ]
+ },
+ "Ao thu lạnh lẽo nước trong veo\nMột chiếc thuyền câu bé tẻo teo": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem depicts the serene and chilly atmosphere of an autumn pond, focusing on the stillness of the water and a tiny fishing boat",
+  "genre": "co_dien",
+  "setting": "A vast, calm, and crystal-clear autumn pond reflecting the sky",
+  "subjects": [
+   "a single tiny wooden fishing boat",
+   "a fishing rod resting on the boat"
+  ],
+  "characters": [],
+  "time_and_weather": "Autumn, cool, clear, early morning light",
+  "mood_colors": "Transparent blue, pale grey, cool silver, muted earth",
+  "avoid": [
+   "people",
+   "city",
+   "buildings",
+   "waves",
+   "storm"
+  ]
+ },
+ "Cỏ non xanh tận chân trời\nCành lê trắng điểm một vài bông hoa": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem depicts a serene spring landscape where lush green grass stretches to the horizon, accented by the delicate white blossoms of a pear tree",
+  "genre": "thien_nhien",
+  "setting": "A vast, open meadow under a clear sky stretching toward the distant horizon",
+  "subjects": [
+   "lush green grass covering the ground",
+   "a pear tree branch with white blossoms"
+  ],
+  "characters": [],
+  "time_and_weather": "Spring morning, bright and clear sunlight",
+  "mood_colors": "Vibrant green, pure white, soft blue, fresh",
+  "avoid": [
+   "people",
+   "buildings",
+   "roads",
+   "fences",
+   "animals"
+  ]
+ },
+ "Trăm năm trong cõi người ta\nChữ tài chữ mệnh khéo là ghét nhau": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "This opening couplet from The Tale of Kieu reflects on the tragic conflict between human talent and destiny in the cycle of life. It emphasizes the philosophical struggle of gifted individuals against the whims of fate",
+  "genre": "co_dien",
+  "setting": "A vast, ethereal cosmic void filled with swirling ink-wash clouds and faint, distant constellations",
+  "subjects": [
+   "a single ancient, weathered stone scroll",
+   "faint golden light rays piercing through dark mist"
+  ],
+  "characters": [],
+  "time_and_weather": "Timeless, misty, dim ethereal light",
+  "mood_colors": "Deep indigo, charcoal grey, muted gold, sepia",
+  "avoid": [
+   "people",
+   "mandarin",
+   "writing brush",
+   "modern city",
+   "buildings"
+  ]
+ },
+ "Thân em như tấm lụa đào\nPhất phơ giữa chợ biết vào tay ai": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem uses the metaphor of a piece of pink silk to express the uncertainty and vulnerability of a young woman's future in marriage. The silk represents her delicate beauty and lack of agency in choosing her destiny",
+  "genre": "ca_dao",
+  "setting": "A bustling, traditional Vietnamese village market square with wooden stalls and stone paths",
+  "subjects": [
+   "a single roll of vibrant pink silk fabric",
+   "a wooden market stall"
+  ],
+  "characters": [
+   {
+    "gender": "female",
+    "age": "young",
+    "description": "a young Vietnamese woman wearing a traditional ao tu than, standing gracefully near the"
+   }
+  ],
+  "time_and_weather": "Midday, bright sunlight, clear sky",
+  "mood_colors": "Vibrant pink, warm golden yellow, earthy brown",
+  "avoid": [
+   "mandarin",
+   "official",
+   "government",
+   "weapon",
+   "factory"
+  ]
+ },
+ "Hỡi cô tát nước bên đàng\nSao cô múc ánh trăng vàng đổ đi": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "A poetic observation of a person scooping water from a ditch at night, where the reflection of the moon is accidentally emptied along with the water",
+  "genre": "ca_dao",
+  "setting": "A rural irrigation ditch at night with a clear reflection of the moon on the water surface",
+  "subjects": [
+   "a wooden water scoop",
+   "ripples on the water surface"
+  ],
+  "characters": [
+   {
+    "gender": "female",
+    "age": "young",
+    "description": "a young Vietnamese woman wearing a brown ao ba ba and a conical leaf"
+   }
+  ],
+  "time_and_weather": "Night, clear sky, bright moonlight",
+  "mood_colors": "Deep blue, shimmering gold, silver, dark shadows",
+  "avoid": [
+   "mandarin",
+   "weapon",
+   "modern city",
+   "street",
+   "sun"
+  ]
+ },
+ "Chiều chiều ra đứng ngõ sau\nTrông về quê mẹ ruột đau chín chiều": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem expresses deep longing and homesickness for one's mother and birthplace, using the metaphor of 'nine-fold pain' to represent intense emotional suffering",
+  "genre": "ca_dao",
+  "setting": "A quiet village lane at the edge of a bamboo hedge looking out toward the horizon",
+  "subjects": [
+   "a distant hazy mountain range",
+   "a narrow dirt path",
+   "a cluster of slender bamboo"
+  ],
+  "characters": [
+   {
+    "gender": "female",
+    "age": "adult",
+    "description": "a lone Vietnamese woman in a simple brown ao ba ba standing and looking"
+   }
+  ],
+  "time_and_weather": "late afternoon, golden sunset, melancholic twilight",
+  "mood_colors": "warm amber, deep shadows, soft hazy blue",
+  "avoid": [
+   "mother",
+   "intestines",
+   "nine",
+   "house",
+   "city"
+  ]
+ },
+ "Làn thu thủy nét xuân sơn\nHoa ghen thua thắm liễu hờn kém xanh": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem describes a woman's exquisite beauty by comparing her eyes to autumn water and her eyebrows to spring mountains, causing nature itself to feel jealous. I will depict the natural elements of water and mountains to represent these metaphors",
+  "genre": "co_dien",
+  "setting": "A serene, ethereal landscape where a calm lake reflects the gentle slopes of distant spring mountains",
+  "subjects": [
+   "a vast expanse of clear autumn water",
+   "misty green spring mountains",
+   "a blooming pink lotus",
+   "a slender weeping willow"
+  ],
+  "characters": [],
+  "time_and_weather": "Early morning, soft spring light, gentle mist",
+  "mood_colors": "Cool blue, soft green, pale pink, ethereal white",
+  "avoid": [
+   "people",
+   "faces",
+   "makeup",
+   "eyes",
+   "eyebrows"
+  ]
+ },
+ "Anh đi anh nhớ quê nhà\nNhớ canh rau muống nhớ cà dầm tương": {
+  "blocked": false,
+  "moderation_checked": true,
+  "interpretation": "The poem expresses deep nostalgia for the simple, rustic flavors of home, specifically morning glory soup and pickled eggplant, which represent the essence of the speaker's homeland",
+  "genre": "ca_dao",
+  "setting": "A humble, rustic kitchen inside a traditional Vietnamese wooden house with a thatched roof",
+  "subjects": [
+   "a ceramic bowl of morning glory soup",
+   "a small clay jar of pickled eggplant",
+   "a pair of wooden chopsticks"
+  ],
+  "characters": [
+   {
+    "gender": "male",
+    "age": "adult",
+    "description": "a young Vietnamese man in a simple ao ba ba, sitting at a wooden"
+   }
+  ],
+  "time_and_weather": "Dusk, warm indoor lantern light, nostalgic atmosphere",
+  "mood_colors": "Warm amber, earthy brown, soft golden glow",
+  "avoid": [
+   "modern kitchen",
+   "city",
+   "restaurant",
+   "fancy food",
+   "mandarin"
+  ]
+ }
+}

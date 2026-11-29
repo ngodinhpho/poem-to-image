@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+outputs/*.png
+__pycache__/
+*.pyc
+
+# Nhật ký, bản sao lưu CSDL (chứa email/mật khẩu băm), file tạm
+logs/
+backups/
+*.sql.gz

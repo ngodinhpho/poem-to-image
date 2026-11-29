@@ -1,0 +1,25 @@
+# Cài PyTorch TRƯỚC theo hướng dẫn tại https://pytorch.org (chọn đúng phiên bản CUDA của GPU), sau đó:
+#   pip install -r requirements.txt
+python-dotenv>=1.0
+pymysql>=1.1
+google-genai>=1.0
+diffusers>=0.30
+transformers>=4.40
+accelerate>=0.30
+safetensors
+pillow
+numpy
+# PHẢI < 5: OpenCV 5 đã bỏ bộ nhận diện mặt Haar (cv2.CascadeClassifier) mà bước sửa mặt cần → sửa mặt bị bỏ qua âm thầm.
+opencv-python-headless>=4.8,<5
+
+# Chỉ cần nếu MySQL của bạn là MySQL 8 (không phải MariaDB của XAMPP):
+# cryptography
+
+# Tùy chọn — chấm điểm CLIP độ khớp thơ–ảnh (clip_eval.py, hoặc ENABLE_CLIP=1):
+# sentence-transformers
+
+# Tùy chọn — phóng to ảnh 2x. Hai gói này hay xung đột với torchvision mới
+# (lỗi "No module named torchvision.transforms.functional_tensor"); nếu gặp, cứ bỏ qua,
+# hệ thống vẫn chạy bình thường và giữ nguyên độ phân giải.
+# realesrgan
+# basicsr
